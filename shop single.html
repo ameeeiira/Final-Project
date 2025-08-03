@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capstone Project</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="m-0 p-0 text-sm justify-center items-center">
+    <!--header-->
+    <div class="bg-[#343942] max-wind-screen lg mx-auto w-full h-90">
+      <header>
+        <div class="flex items-center justify-between px-20 py-10">
+          <div class="p-2 border-1 border-[#E1B168] pl-7 pr-7 text-white">
+            Call-957654321
+          </div>
+          <!--logo-->
+          <div class="w-60"><img src="./Logo (1).svg" alt="Logo" /></div>
+
+          <!--for reservation-->
+          <div class="flex items-center space-x-4">
+            <i class="fas fa-shopping-cart text-white text-xl"></i>
+            <button class="bg-[#E1B168] p-2 pl-6 pr-6">Reservation</button>
+          </div>
+        </div>
+
+        <!--navigation bar-->
+        <div
+          class="flex border-t-1 border-[#555555] w-full border-b-1 border-[#555555] p-1"
+        >
+          <nav class="text-white text-sm flex space-x-8 ml-20">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+          <img class="ml-75" src="./Social Media Icon.svg " alt="icons" />
+        </div>
+        <div class="float-center flex justify-center text-center m-10">
+          <h3
+            class="border-t-1 border-[#E1B168] border-b-1 border-[#E1B168] font-semibold text-white text-xl"
+          >
+            Shop Single
+          </h3>
+        </div>
+      </header>
+    </div>
+
+    <section class="bg-white text-[#192839] py-24 px-6">
+      <div
+        class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
+      >
+        <!-- Image -->
+        <div>
+          <img
+            src="./images/our chef/Image (10).png"
+            alt="Chicken Burger"
+            class="w-full h-auto object-cover shadow-md"
+          />
+        </div>
+
+        <!-- Content -->
+        <div class="space-y-6">
+          <h2
+            class="text-4xl font-bold"
+            style="font-family: 'Cormorant Infant', serif"
+          >
+            Chicken Burger
+          </h2>
+
+          <div class="flex items-center space-x-1 text-yellow-400">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+            <span
+              class="text-sm text-gray-500 ml-2"
+              style="font-family: 'Josefin Sans', sans-serif"
+              >(4.5)</span
+            >
+          </div>
+
+          <div class="flex items-center space-x-4 text-xl font-semibold">
+            <span
+              class="line-through text-gray-400"
+              style="font-family: 'Josefin Sans', sans-serif"
+              >$120</span
+            >
+            <span
+              class="text-[#192839]"
+              style="font-family: 'Josefin Sans', sans-serif"
+              >$100</span
+            >
+          </div>
+
+          <p
+            class="text-sm text-gray-600 leading-relaxed"
+            style="font-family: 'Josefin Sans', sans-serif"
+          >
+            Interactively procrastinate high-payoff content without backward
+            compatible data uickly cultivate optimal processes and tactical via
+            accurate e-markets.
+          </p>
+
+          <div class="flex items-center space-x-4">
+            <input
+              type="number"
+              value="1"
+              min="1"
+              class="w-20 px-3 py-2 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#E1B168]"
+            />
+            <button
+              class="bg-[#E1B168] text-white uppercase px-6 py-3 text-sm font-semibold hover:bg-[#c99a48] transition"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              Add to Cart
+            </button>
+          </div>
+
+          <div>
+            <p
+              class="text-sm text-gray-500"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              Serial No: <span class="text-[#192839] font-medium">#C1245</span>
+            </p>
+          </div>
+
+          <div>
+            <p
+              class="text-sm text-gray-500"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              Category: <span class="text-[#192839] font-medium">Food</span>
+            </p>
+          </div>
+
+          <div>
+            <p
+              class="text-sm text-gray-500"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              Tags:
+              <span class="text-[#192839] font-medium"
+                >burger, chicken, lunch</span
+              >
+            </p>
+          </div>
+
+          <div class="flex items-center space-x-4 mt-2">
+            <span class="text-sm text-gray-500">Share:</span>
+            <a href="#" class="text-gray-600 hover:text-[#E1B168]"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="text-gray-600 hover:text-[#E1B168]"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="text-gray-600 hover:text-[#E1B168]"
+              ><i class="fab fa-pinterest-p"></i
+            ></a>
+            <a href="#" class="text-gray-600 hover:text-[#E1B168]"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white text-[#192839] py-16 px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="flex space-x-4 mb-6">
+          <button
+            onclick="switchTab('descTab')"
+            id="descBtn"
+            class="py-2 px-4 text-sm font-semibold text-[#192839] border-b-2 border-[#192839]"
+            style="font-family: 'Josefin Sans', sans-serif"
+          >
+            Description
+          </button>
+          <button
+            onclick="switchTab('reviewTab')"
+            id="reviewBtn"
+            class="py-2 px-4 text-sm font-semibold text-gray-400"
+            style="font-family: 'Josefin Sans', sans-serif"
+          >
+            Reviews
+          </button>
+        </div>
+
+        <div id="descTab" class="leading-relaxed py-6">
+          <div class="border-t border-dashed border-gray-400 mb-6"></div>
+          <h3 class="text-lg font-semibold mb-4">Description</h3>
+          <p style="font-family: 'Josefin Sans', sans-serif">
+            Progressively maintain extensive infomediaries via extensible
+            niches. Dramatically disseminate standardized metrics resource
+            leveling processes. Objectively pursue diverse catalysts for change
+            for interoperable meta-services. Proactively fabricate one-to-one
+            materials effective e-business. Completely synergize scalable
+            e-commerce rather than high standards in e-services. Assertively
+            iterate resource maximizing products leading-edge intellectual
+            capital high standards in e-services.
+          </p>
+          <div class="border-t border-dashed border-gray-400 mt-6"></div>
+        </div>
+
+        <div id="reviewTab" class="hidden py-6 text-gray-600">
+          <div class="border-t border-dashed border-gray-400 mb-6"></div>
+          <p>No reviews available.</p>
+          <div class="border-t border-dashed border-gray-400 mt-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white text-[#192839] py-24 px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-2xl font-semibold text-[#192839]">Related Dishes</h2>
+          <button
+            class="border border-[#E1B168] text-[#E1B168] uppercase py-3 px-8 text-sm font-semibold hover:bg-[#E1B168] hover:text-[#343942] transition"
+          >
+            Order Now
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
+          <div class="bg-white text-[#192839] shadow">
+            <img
+              src="./images/our chef/Image (9).png"
+              alt="Food 4"
+              class="w-full h-80 object-cover"
+            />
+            <div class="bg-white text-black p-6">
+              <h3
+                class="text-lg font-semibold"
+                style="font-family: 'Josefin Sans', sans-serif"
+              >
+                Loaded Nachos
+              </h3>
+              <div class="mt-6 flex items-center">
+                <span class="w-2 h-2 bg-black mr-2"></span>
+                <div
+                  class="border-b border-dashed border-gray-400 flex-grow"
+                ></div>
+                <span class="w-2 h-2 bg-black ml-2"></span>
+              </div>
+              <div class="mt-4 flex justify-between items-center">
+                <div>
+                  <span class="line-through text-gray-400 text-sm block"
+                    >$120</span
+                  >
+                  <span class="text-lg font-bold text-black block">$100</span>
+                </div>
+                <div class="flex text-yellow-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white text-[#192839] shadow">
+            <img
+              src="./images/our chef/Image (7).png"
+              alt="Food 5"
+              class="w-full h-80 object-cover"
+            />
+            <div class="bg-white text-black p-6">
+              <h3
+                class="text-lg font-semibold"
+                style="font-family: 'Josefin Sans', sans-serif"
+              >
+                Creamy Alfredo Pasta
+              </h3>
+              <div class="mt-6 flex items-center">
+                <span class="w-2 h-2 bg-black mr-2"></span>
+                <div
+                  class="border-b border-dashed border-gray-400 flex-grow"
+                ></div>
+                <span class="w-2 h-2 bg-black ml-2"></span>
+              </div>
+              <div class="mt-4 flex justify-between items-center">
+                <div>
+                  <span class="line-through text-gray-400 text-sm block"
+                    >$120</span
+                  >
+                  <span class="text-lg font-bold text-black block">$100</span>
+                </div>
+                <div class="flex text-yellow-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white text-[#192839] shadow">
+            <img
+              src="./images/our chef/Image (8).png"
+              alt="Food 6"
+              class="w-full h-80 object-cover"
+            />
+            <div class="bg-white text-black p-6">
+              <h3
+                class="text-lg font-semibold"
+                style="font-family: 'Josefin Sans', sans-serif"
+              >
+                Crispy Chicken Tenders
+              </h3>
+              <div class="mt-6 flex items-center">
+                <span class="w-2 h-2 bg-black mr-2"></span>
+                <div
+                  class="border-b border-dashed border-gray-400 flex-grow"
+                ></div>
+                <span class="w-2 h-2 bg-black ml-2"></span>
+              </div>
+              <div class="mt-4 flex justify-between items-center">
+                <div>
+                  <span class="line-through text-gray-400 text-sm block"
+                    >$120</span
+                  >
+                  <span class="text-lg font-bold text-black block">$100</span>
+                </div>
+                <div class="flex text-yellow-400">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                    <path d="..." />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1F242C] text-white pt-16 mt-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <!-- Top -->
+        <div
+          class="flex flex-col md:flex-row items-center justify-between gap-10 pb-12"
+        >
+          <!-- Left -->
+          <div class="text-center md:text-left">
+            <h3
+              class="text-xl font-semibold mb-0"
+              style="
+                text-decoration: underline;
+                font-family: 'Josefin Sans', sans-serif;
+              "
+            >
+              Instagram Feed
+            </h3>
+          </div>
+
+          <!-- Middle -->
+          <div class="flex justify-center items-center">
+            <img
+              src="./images/homepage_images/nav-logo.webp"
+              alt="Logo"
+              class="h-32"
+            />
+          </div>
+          <!-- Right -->
+          <div class="flex justify-center md:justify-end items-center gap-5">
+            <a href="#" class="text-white hover:text-[#E1B168] text-xl"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="text-white hover:text-[#E1B168] text-xl"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="text-white hover:text-[#E1B168] text-xl"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="text-white hover:text-[#E1B168] text-xl"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Middle -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 gap-10 py-12 border-b border-gray-700"
+        >
+          <!-- Left -->
+          <div class="text-center md:text-left">
+            <h4
+              class="font-semibold text-base mb-3 border-b-1 border-t-1 border-[#E1B168] w-19"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              CONTACT
+            </h4>
+            <p
+              class="text-white-400"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              5 Rue Dalou, 75015 Paris
+            </p>
+            <p
+              class="text-white-400"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              <span class="text-[#E1B168]">Call</span> - +33 156 78 89 56
+            </p>
+            <p
+              class="text-white-400"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              <span class="text-[#E1B168]">benoit@mail.com</span>
+            </p>
+          </div>
+
+          <!-- Middle-->
+          <div class="text-center">
+            <h4
+              class="text-base mb-4 text-center"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              Join our mailing list for updates, Get news & offers events.
+            </h4>
+            <form
+              class="flex flex-col sm:flex-row items-center justify-center gap-0"
+            >
+              <input
+                type="email"
+                placeholder="Email"
+                style="font-family: 'Josefin Sans', sans-serif"
+                class="px-10 py-3 bg-transparent border border-gray-500 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#E1B168] w-full sm:w-auto"
+              />
+              <button
+                type="submit"
+                class="px-6 py-3 bg-[#ffffff] text-[#1F242C] font-semibold"
+                style="font-family: 'Josefin Sans', sans-serif"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+
+          <!-- Right -->
+          <div class="text-center md:text-right">
+            <h4
+              class="font-semibold text-base mb-3 border-b-1 border-t-1 border-[#E1B168] w-37 ml-50"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              WORKING HOURS
+            </h4>
+            <p
+              class="text-white-400"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              <span class="text-[#E1B168]">Mon - Fri</span>: 7am - 6pm
+            </p>
+            <p
+              class="text-white-400"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              <span class="text-[#E1B168]">Sat</span> : 7am - 5pm
+            </p>
+            <p
+              class="text-white-400"
+              style="font-family: 'Josefin Sans', sans-serif"
+            >
+              <span class="text-[#E1B168]">SatSun</span> : 7am - 6am
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Section -->
+        <div
+          class="flex flex-col md:flex-row justify-between items-center py-6 text-sm text-gray-400 gap-2"
+        >
+          <p
+            class="text-center md:text-left text-white"
+            style="font-family: 'Josefin Sans', sans-serif"
+          >
+            © Copyright - Restaurantate | Designed by
+            <span class="text-[#E1B168]"> VictorFlow </span> Templates - Powered
+            by <span class="text-[#E1B168]"> Webflow</span>
+          </p>
+          <div class="flex gap-4">
+            <a
+              href="#"
+              class="text-white"
+              style="font-family: 'Josefin Sans', sans-serif"
+              >Styleguide</a
+            >
+            <span>/</span>
+            <a
+              href="#"
+              class="text-white"
+              style="font-family: 'Josefin Sans', sans-serif"
+              >Licenses</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
